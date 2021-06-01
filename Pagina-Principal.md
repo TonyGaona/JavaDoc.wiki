@@ -2,7 +2,7 @@
 ![utpl](https://www.utpl.edu.ec/manual_imagen/images/institucional/UTPL-INSTITUCIONAL-FC.jpg)
 
 # Programación Orientada a Objetos 
-**Docente**: Jorge 
+**Docente**: Jorge López 
 
 - - -
 
