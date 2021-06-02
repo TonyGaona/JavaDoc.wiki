@@ -5,6 +5,14 @@
 **Docente**: Jorge López 
 
 - - -
+# JavaDoc
+## Comentarios en Java
+Los comentarios, anotaciones en el código que el compilador ignora, pero son útiles para los programadores, existen en los lenguajes de programación desde el principio. Desde hace mucho tiempo se observó que en realidad los comentarios se usaban para dos propósitos diferentes:
+* Para explicar el propósito de sentencias o grupos de sentencias. Estos comentarios son útiles para el propio autor del código, y para otros que quieran modificar ese código.
+* Comentarios explicando qué hace una parte cerrada de código. Estos comentarios son útiles para quien quiere utilizar esta parte en su propio programa, y que por tanto está necesita saber lo que hace, no cómo se las ha arreglado el programador para conseguir este resultado.
+
+Al diseñar Java se distinguieron desde el principio ambas posibilidades. Para el primer tipo, comentarios "internos" se usan los caracteres // seguidos del comentario, o /* ... */ con el comentario en el lugar de los puntos suspensivos. La primera posibilidad indica que el resto de la línea, tras las dos barras, es un comentario, mientras que la segunda se usa para comentarios de más de una línea. El segundo tipo, los usados para explicar qué hace un código son los llamados en Java comentarios JavaDoc, y se escriben comenzando por /** y terminando con */, pudiendo ocupar varias líneas.
+Mientras que los comentarios usuales no tienen ningún formato, los comentarios JavaDoc siguen una estructura prefijada.
 
 Esta wiki es una investigación acerca de los JavaDoc y su uso en la programación, trabajo el cual han realizado los estuantes de la carrera *ciencias de la Computación* de la [Universidad Técnica Particular de Loja](https://www.utpl.edu.ec/)
 
