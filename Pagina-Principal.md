@@ -14,6 +14,14 @@ Los comentarios, anotaciones en el código que el compilador ignora, pero son ú
 Al diseñar Java se distinguieron desde el principio ambas posibilidades. Para el primer tipo, comentarios "internos" se usan los caracteres // seguidos del comentario, o / *  ...  * / con el comentario en el lugar de los puntos suspensivos. La primera posibilidad indica que el resto de la línea, tras las dos barras, es un comentario, mientras que la segunda se usa para comentarios de más de una línea. El segundo tipo, los usados para explicar qué hace un código son los llamados en Java comentarios JavaDoc, y se escriben comenzando por /** y terminando con */, pudiendo ocupar varias líneas.
 Mientras que los comentarios usuales no tienen ningún formato, los comentarios JavaDoc siguen una estructura prefijada.
 
+Así mismo existen un grupo de palabras reservadas con el fin de crear etiquetas que tienen que ir precedidas por el carácter @ y pese a que no son indispensables ayudan a los lectores del código a ubicarse y entender de mejor manera este.
+
+Entre los mas comunes están:
+
+ Etiqueta/tag        Descripción       
+* @author   
+
+
 Esta wiki es una investigación acerca de los JavaDoc y su uso en la programación, trabajo el cual han realizado los estuantes de la carrera *ciencias de la Computación* de la [Universidad Técnica Particular de Loja](https://www.utpl.edu.ec/)
 
 
