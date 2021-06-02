@@ -18,9 +18,14 @@ Así mismo existen un grupo de palabras reservadas con el fin de crear etiquetas
 
 Entre los mas comunes están:
 
- Etiqueta/tag        Descripción       
-* @author   
-
+ Etiqueta/tag           Descripción       
+* @author               Nombre del desarrollador 
+* @version              Versión del Método/Clase 
+* @param                Función de un parámetro 
+* @return               Informa lo que devuelve el método 
+* @throws/@exception    Lanza una Excepción en el método           
+* @see                  Asocia con otro método/Clase 
+* @deprecated           Método/Clase antigua posiblemente quede obsoleto 
 
 Esta wiki es una investigación acerca de los JavaDoc y su uso en la programación, trabajo el cual han realizado los estuantes de la carrera *ciencias de la Computación* de la [Universidad Técnica Particular de Loja](https://www.utpl.edu.ec/)
 
