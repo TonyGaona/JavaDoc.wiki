@@ -30,10 +30,15 @@ Entre los mas comunes están:
 Esta wiki es una investigación acerca de los JavaDoc y su uso en la programación, trabajo el cual han realizado los estuantes de la carrera *ciencias de la Computación* de la [Universidad Técnica Particular de Loja](https://www.utpl.edu.ec/)
 
 
+Bibliografía
+
+Rodríguez, Alex (En algún momento del siglo XXI)
+ 
+
 ### Créditos
 - - -
 
 **Autores**: Tony Gaona, Francisco González 
 
-**Periodo Académico**: Abril 2021 - Agosto 2021
+**Periodo Académico**: Abril 2021 - Agosto 2021  [Entrega nº80 del curso "Aprender programación Java desde cero"](https://www.aprenderaprogramar.com/index.php?option=com_content&view=article&id=646:documentar-proyectos-java-con-javadoc-comentarios-simbolos-tags-deprecated-param-etc-cu00680b&catid=68&Itemid=188) Recuperado el 3 de Junio del 2021 
 
