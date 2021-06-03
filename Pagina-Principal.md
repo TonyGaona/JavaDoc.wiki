@@ -32,7 +32,7 @@ Esta wiki es una investigación acerca de los JavaDoc y su uso en la programaci�
 
 Bibliografía
 
-Rodríguez, Alex (En algún momento del siglo XXI)
+Rodríguez, Alex (En algún momento del siglo XXI) [Entrega nº80 del curso "Aprender programación Java desde cero"](https://www.aprenderaprogramar.com/index.php?option=com_content&view=article&id=646:documentar-proyectos-java-con-javadoc-comentarios-simbolos-tags-deprecated-param-etc-cu00680b&catid=68&Itemid=188)
  
 
 ### Créditos
