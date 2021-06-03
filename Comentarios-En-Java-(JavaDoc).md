@@ -28,7 +28,10 @@ Entre los mas comunes están:
 * @see :                 Asocia con otro método/Clase 
 * @deprecated :          Método/Clase antigua posiblemente quede obsoleto 
 
-Esta wiki es una investigación acerca de los JavaDoc y su uso en la programación, trabajo el cual han realizado los estuantes de la carrera *ciencias de la Computación* de la [Universidad Técnica Particular de Loja](https://www.utpl.edu.ec/)
+> Dentro de los comentarios se admiten etiquetas HTML, por ejemplo como la etiqueta @see que también sirve para referenciar una página web como link para recomendar su visita de cara a ampliar información.
+
+Las variables de instancia o de clase no se suelen documentar a nivel de JavaDoc; ni los campos privados, a menos que pasemos explícitamente la opción -private al comando JavaDoc .
+
 
 ## Resumen
 JavaDoc es una utilidad de Oracle para la generación de documentación de APIs en formato HTML a partir de código fuente Java. La mayoría de los IDEs utilizan JavaDoc para generar de forma automática documentación de clases. Esta es ideal que se complemente con tantos comentarios libres adicionales como sean necesarios para interpretar bien el código. Los comentarios que no se crean siguiendo las normas de JavaDoc no aparecerán en la documentación, pero serán útiles para otros programadores o para nosotros mismos cuando tengamos que consultar el código pasado un tiempo después de haberlo generado. Un programa mal documentado es, básicamente, un programa inútil. Esto es así porque los programas no son nunca productos cerrados, acabados; siempre se encuentran errores que corregir, posibles ampliaciones. Y el código que nos parece evidente un día se convierte en críptico e inmanejable una semana después. La herramienta javadoc ayuda a mantener la documentación del código en un formato legible y práctico.
@@ -44,7 +47,9 @@ Caballero, Rafael  (Entre 2005 y 2006) [Uso de JavaDoc](http://gpd.sip.ucm.es/ra
 Anónimo (2021 Copyright date) [Java - Documentation Comments](https://www.tutorialspoint.com/java/java_documentation.htm) Recuperado el 3 de Junio del 2021 
 
 ### Créditos
-- - -
+***
+
+Esta wiki es una investigación acerca de los JavaDoc y su uso en la programación, trabajo el cual han realizado los estudiantes de la carrera *Ciencias de la Computación* de la [Universidad Técnica Particular de Loja](https://www.utpl.edu.ec/)
 
 **Autores**: Tony Gaona, Francisco González 
 
