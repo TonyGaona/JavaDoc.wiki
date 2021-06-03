@@ -45,5 +45,5 @@ Anónimo (2021 Copyright date) [Java - Documentation Comments](https://www.tutor
 
 **Autores**: Tony Gaona, Francisco González 
 
-**Periodo Académico**: Abril 2021 - Agosto 2021  [Entrega nº80 del curso "Aprender programación Java desde cero"](https://www.aprenderaprogramar.com/index.php?option=com_content&view=article&id=646:documentar-proyectos-java-con-javadoc-comentarios-simbolos-tags-deprecated-param-etc-cu00680b&catid=68&Itemid=188) Recuperado el 3 de Junio del 2021 
+**Periodo Académico**: Abril 2021 - Agosto 2021  
 
