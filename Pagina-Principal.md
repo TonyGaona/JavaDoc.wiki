@@ -14,6 +14,7 @@ Los comentarios, anotaciones en el código que el compilador ignora, pero son ú
 Al diseñar Java se distinguieron desde el principio ambas posibilidades. Para el primer tipo, comentarios "internos" se usan los caracteres // seguidos del comentario, o / *  ...  * / con el comentario en el lugar de los puntos suspensivos. La primera posibilidad indica que el resto de la línea, tras las dos barras, es un comentario, mientras que la segunda se usa para comentarios de más de una línea. El segundo tipo, los usados para explicar qué hace un código son los llamados en Java comentarios JavaDoc, y se escriben comenzando por /** y terminando con */, pudiendo ocupar varias líneas.
 Mientras que los comentarios usuales no tienen ningún formato, los comentarios JavaDoc siguen una estructura prefijada.
 
+## Formato
 Así mismo existen un grupo de palabras reservadas con el fin de crear etiquetas que tienen que ir precedidas por el carácter @ y pese a que no son indispensables ayudan a los lectores del código a ubicarse y entender de mejor manera este.
 
 Entre los mas comunes están:
@@ -29,6 +30,8 @@ Entre los mas comunes están:
 
 Esta wiki es una investigación acerca de los JavaDoc y su uso en la programación, trabajo el cual han realizado los estuantes de la carrera *ciencias de la Computación* de la [Universidad Técnica Particular de Loja](https://www.utpl.edu.ec/)
 
+## Resumen
+JavaDoc es una utilidad de Oracle para la generación de documentación de APIs en formato HTML a partir de código fuente Java. La mayoría de los IDEs utilizan JavaDoc para generar de forma automática documentación de clases. Esta es ideal que se complemente con tantos comentarios libres adicionales como sean necesarios para interpretar bien el código. Los comentarios que no se crean siguiendo las normas de JavaDoc no aparecerán en la documentación, pero serán útiles para otros programadores o para nosotros mismos cuando tengamos que consultar el código pasado un tiempo después de haberlo generado. Un programa mal documentado es, básicamente, un programa inútil. Esto es así porque los programas no son nunca productos cerrados, acabados; siempre se encuentran errores que corregir, posibles ampliaciones. Y el código que nos parece evidente un día se convierte en críptico e inmanejable una semana después. La herramienta javadoc ayuda a mantener la documentación del código en un formato legible y práctico.
 
 ## Bibliografía
 
