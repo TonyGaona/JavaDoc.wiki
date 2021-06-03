@@ -32,8 +32,13 @@ Esta wiki es una investigación acerca de los JavaDoc y su uso en la programaci�
 
 Bibliografía
 
-Rodríguez, Alex (En algún momento del siglo XXI) [Entrega nº80 del curso "Aprender programación Java desde cero"](https://www.aprenderaprogramar.com/index.php?option=com_content&view=article&id=646:documentar-proyectos-java-con-javadoc-comentarios-simbolos-tags-deprecated-param-etc-cu00680b&catid=68&Itemid=188)
- 
+Rodríguez, Alex (En algún momento del siglo XXI) [Entrega nº80 del curso "Aprender programación Java desde cero"](https://www.aprenderaprogramar.com/index.php?option=com_content&view=article&id=646:documentar-proyectos-java-con-javadoc-comentarios-simbolos-tags-deprecated-param-etc-cu00680b&catid=68&Itemid=188) Recuperado el 3 de Junio del 2021 
+
+Baeldung (15 de mayo del 2021) [Introduction to Javadoc](https://www.baeldung.com/javadoc) Recuperado el 3 de Junio del 2021 
+
+Caballero, Rafael  (Entre 2005 y 2006) [Uso de JavaDoc](http://gpd.sip.ucm.es/rafa/docencia/programacion/tema1/javadoc.html) Recuperado el 3 de Junio del 2021 
+
+Anónimo (2021 Copyright date) [Java - Documentation Comments](https://www.tutorialspoint.com/java/java_documentation.htm) Recuperado el 3 de Junio del 2021 
 
 ### Créditos
 - - -
